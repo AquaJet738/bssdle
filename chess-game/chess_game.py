@@ -1,28 +1,3 @@
-"""
-Graphical Chess Game (pygame-ce)
-----------------------------------
-Click-to-move chess with a rendered board, legal-move highlighting,
-check/checkmate detection, and an optional random-move bot opponent.
- 
-Requires:
-    pip install pygame-ce chess
- 
-    (pygame-ce is the actively maintained "Community Edition" fork of
-    pygame. It's a drop-in replacement - it still installs and imports
-    as the "pygame" module - and it's the version to use if plain
-    "pygame" fails to build on your Python version, e.g. Python 3.14+.)
- 
-Run:
-    python chess_gui.py
- 
-Controls:
-    - Click a piece to select it (legal destination squares light up)
-    - Click a highlighted square to move there
-    - Click the same piece again (or right-click) to deselect
-    - Pawn promotion: a small menu appears - click Q / R / B / N
-    - Press 'r' to restart, 'u' to undo a move
-"""
- 
 import sys
 import random
  
